@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recycle Item Sorter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Recycle Item Sorter</h1>
+
+    <!-- Input Form -->
+    <label for="itemName">Item Name:</label>
+    <input type="text" id="itemName" placeholder="Enter item name">
+
+    <label for="itemType">Select Category:</label>
+    <select id="itemType">
+      <option value="Plastic">Plastic</option>
+      <option value="Paper">Paper</option>
+      <option value="Metal">Metal</option>
+      <option value="Glass">Glass</option>
+      <option value="Organic">Organic</option>
+      <option value="E-waste">E-waste</option>
+    </select>
+
+    <button onclick="addItem()">Add Item</button>
+    <button onclick="clearItems()">Clear List</button>
+
+    <!-- Results -->
+    <div class="results" id="results">
+      <p>No items added yet.</p>
+    </div>
+
+    <!-- Pie Chart -->
+    <h2 style="text-align:center; color:#28a745; margin-top:30px;">Category Distribution</h2>
+    <canvas id="categoryChart" width="400" height="400"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
